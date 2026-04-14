@@ -19,4 +19,7 @@
             android:id="@+id/actionStudentDetail"
             app:destination="@id/studentDetailFragment" />
     </fragment>
+    <argument
+        android:name="id"
+        app:argType="string" />
 </navigation>
