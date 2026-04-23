@@ -6,20 +6,25 @@
     app:startDestination="@id/studentListFragment">
 
     <fragment
-        android:id="@+id/studentDetailFragment"
-        android:name="com.ubaya.studentproject.view.StudentDetailFragment"
-        android:label="fragment_student_detail"
-        tools:layout="@layout/fragment_student_detail" />
-    <fragment
         android:id="@+id/studentListFragment"
         android:name="com.ubaya.studentproject.view.StudentListFragment"
         android:label="fragment_student_list"
-        tools:layout="@layout/fragment_student_list" >
+        tools:layout="@layout/fragment_student_list">
+
         <action
             android:id="@+id/actionStudentDetail"
             app:destination="@id/studentDetailFragment" />
     </fragment>
-    <argument
-        android:name="id"
-        app:argType="string" />
+
+    <fragment
+        android:id="@+id/studentDetailFragment"
+        android:name="com.ubaya.studentproject.view.StudentDetailFragment"
+        android:label="fragment_student_detail"
+        tools:layout="@layout/fragment_student_detail">
+
+        <argument
+            android:name="id"
+            app:argType="string" />
+    </fragment>
+
 </navigation>

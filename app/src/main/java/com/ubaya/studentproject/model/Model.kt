@@ -3,13 +3,13 @@ package com.ubaya.studentproject.model
 import com.google.gson.annotations.SerializedName
 
 data class Student(
-    val id:String?,
+    val id: String,
     @SerializedName("student_name")
-    val name:String?,
+    val name: String?,
     @SerializedName("birth_of_date")
-    val bod:String?,
-    val phone:String?,
+    val bod: String?,
+    val phone: String?,
     @SerializedName("photo_url")
-    val photoUrl:String
+    val photoUrl: String
 )
 
